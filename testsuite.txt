@@ -1,0 +1,12 @@
+1.Test suite(smoke)
+Login page
+Registration page
+Payment page
+
+
+2.Test suite(search page)
+search by keywords
+search with different filtres
+
+3.Test suite(regression)
+All suites
