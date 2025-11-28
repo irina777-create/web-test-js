@@ -6,4 +6,4 @@ Click Login button
 
 Expected result:
 "Incorrect username or password".message was displayed.
-User stays on the same page
+User stays on the same page .

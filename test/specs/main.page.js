@@ -14,4 +14,4 @@ class LoginPage{
         await this.loginButton.click(value)
     }
 }
-export default new LoginPage()
+export default new LoginPage();

@@ -9,4 +9,4 @@ search by keywords
 search with different filtres
 
 3.Test suite(regression)
-All suites
+All suites.
